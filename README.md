@@ -28,6 +28,4 @@ Both scripts display the detected objects in a separate window. Press **Q** whil
 
 ## Demo
 
-[![Comparison with and without the model](demo/preview.jpg)](https://raw.githubusercontent.com/Krysis-ux/viora/main/demo/comparison.mp4)
-
-[Watch the comparison](https://raw.githubusercontent.com/Krysis-ux/viora/main/demo/comparison.mp4)
+https://github.com/user-attachments/assets/adff9117-5914-470d-b40b-0798bbcdec87
